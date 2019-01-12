@@ -6,6 +6,10 @@
 ![流程1](http://dl2.iteye.com/upload/attachment/0024/9075/85397bd1-2737-3e73-8b17-a418f63dc87a.jpg)
 ![流程2](http://dl2.iteye.com/upload/attachment/0024/9079/4ce303cd-1133-31a8-aede-af9d1247ecd9.jpg)
 
+   打包流程
+   打包流程就是对源码打包，这个通过dh_*命令族解决。
+   需要特别说明的是dh_*命令安装的核心文件是*.install(或者install)文件和*.dir（或者dir）这2个文件，*.install指定安装的动作，通常是要安装的文件或者目录，空格，目的位置，*.dir指定*.install中需要忽略的文件夹或路径。该两个文件有dh_install命令负责处理。同样debian目录下面的其他文件都几乎以后对应的命令处理。说明一下debian目录的产生执行dh_make就可以产生。在说明一下通过源码制作安装包时对源码目录和源码的tar文件的名字及格式有严格的要求，稍有不一致就会出错。
+
 详细可以参考如下链接：https://blog.csdn.net/hmsiwtv/article/details/20298029
    
 
