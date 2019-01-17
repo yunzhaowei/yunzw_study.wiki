@@ -26,8 +26,8 @@ go程序的入口是main包，这和c的入口是main函数一个道理。
 解压到想要安装的位置，然后找到liteide\bin\liteide.exe，直接运行就可以了，当然可以创建一个快捷方式到桌面。
 
 
-go的网络编程：
-https://blog.csdn.net/redenval/article/details/79911167
+go的网络编程：https://blog.csdn.net/redenval/article/details/79911167
 
-go中文学习网：https://studygolang.com/dl
+Golang构建HTTP服务（一）--- net/http库源码笔记:https://www.jianshu.com/p/be3d9cdc680b
+Golang构建HTTP服务（二）--- Handler，ServeMux与中间件：https://www.jianshu.com/p/16210100d43d
 
