@@ -14,6 +14,11 @@ GOPATH命令是需要我们配置成当前路径的，这个是为我们编程�
 源码安装，我们一般需要配置path变量，目的是找到go命令位置。配置GOPATH指向当前路径。GOROOT不用管。
 
 
+
+开发环境：https://sourceforge.net/projects/liteide/
+解压到想要安装的位置，然后找到liteide\bin\liteide.exe，直接运行就可以了，当然可以创建一个快捷方式到桌面。
+
+
 编译go程序。
 go build -o special_a_program_name
 当然可以直接运行，好像是：
