@@ -25,3 +25,7 @@ go程序的入口是main包，这和c的入口是main函数一个道理。
 集成开发环境：https://sourceforge.net/projects/liteide/
 解压到想要安装的位置，然后找到liteide\bin\liteide.exe，直接运行就可以了，当然可以创建一个快捷方式到桌面。
 
+
+go的网络编程：
+https://blog.csdn.net/redenval/article/details/79911167
+
